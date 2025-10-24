@@ -19,4 +19,4 @@ Orientações e passo a passo sobre onde encontrar o Mock TPP e como utilizá-lo
 Recomendamos começar pela página de Introdução.
 
 ## Problemas e Dúvidas
-Caso encontre algum problema ou tenha alguma dúvida sobre o uso do Mock OPIN, por favor, abra um ticket diretamente no Service Desk do ecossistema: https://servicedesk.opinbrasil.com.br/
+Caso encontre algum problema ou tenha alguma dúvida sobre o uso do Mock TPP, por favor, abra um ticket diretamente no Service Desk do ecossistema: https://servicedesk.opinbrasil.com.br/
