@@ -1,6 +1,6 @@
 Esta página apresenta um guia completo para a utilização o Mock TPP.
 
-## Onde encontrar o Mock OPIN
+## Onde encontrar o Mock TPP
 
 O Mock TPP está disponível como um projeto open source neste repositório e também está deployado para uso geral. A versão deployada do Mock TPP está disponível em: https://tpp.mockinsurance.opinbrasil.com.br/.
 
