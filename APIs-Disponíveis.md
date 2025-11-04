@@ -18,16 +18,16 @@ Esta página lista todas as APIs do Open Insurance Brasil cujas jornadas já est
 | 2 | Responsibility | 🛠️ Em desenvolvimento |  |
 | 2 | Rural | 🛠️ Em desenvolvimento |  |
 | 2 | Transport | 🛠️ Em desenvolvimento | |
-| 3 | Claim Notification | 🛠️ Em desenvolvimento | |
-| 3 | Endorsement | 🛠️ Em desenvolvimento | |
-| 3 | Quote Acceptance and Branches Abroad | 🛠️ Em desenvolvimento | |
-| 3 | Quote Auto | 🛠️ Em desenvolvimento | |
-| 3 | Quote Capitalization | 🛠️ Em desenvolvimento | |
-| 3 | Quote Contract LifePension | 🛠️ Em desenvolvimento | |
-| 3 | Quote Financial Risk | 🛠️ Em desenvolvimento | |
-| 3 | Quote Housing | 🛠️ Em desenvolvimento | |
-| 3 | Quote Patrimonial | 🛠️ Em desenvolvimento | |
-| 3 | Quote Person | 🛠️ Em desenvolvimento | |
-| 3 | Quote Responsibility | 🛠️ Em desenvolvimento | |
-| 3 | Quote Rural | 🛠️ Em desenvolvimento | |
-| 3 | Quote Transport | 🛠️ Em desenvolvimento | |
+| 3 | Claim Notification | 🚧 A ser desenvolvido em breve | |
+| 3 | Endorsement | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Acceptance and Branches Abroad | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Auto | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Capitalization | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Contract LifePension | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Financial Risk | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Housing | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Patrimonial | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Person | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Responsibility | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Rural | 🚧 A ser desenvolvido em breve | |
+| 3 | Quote Transport | 🚧 A ser desenvolvido em breve | |
