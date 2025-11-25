@@ -2,32 +2,34 @@ Esta página lista todas as APIs do Open Insurance Brasil cujas jornadas já est
 
 | Fase | API | Status | Observação |
 | --- |---|---|---|
-| 2 | Acceptance and Branches Abroad | 🛠️ Em desenvolvimento | |
-| 2 | Auto | 🛠️ Em desenvolvimentol |  |
-| 2 | Capitalization Title | 🛠️ Em desenvolvimento |  |
-| 2 | Consents | 🛠️ Em desenvolvimento | |
+| 2 | Acceptance and Branches Abroad | ✅ Disponível | |
+| 2 | Auto | ✅ Disponível |  |
+| 2 | Capitalization Title | ✅ Disponível |  |
+| 2 | Consents | ✅ Disponível | |
 | 2 | Customers | ✅ Disponível |  |
-| 2 | Financial Assistance | 🛠️ Em desenvolvimento |  |
-| 2 | Financial Risk | 🛠️ Em desenvolvimento |  |
-| 2 | Housing | 🛠️ Em desenvolvimento |  |
-| 2 | Life Pension | 🛠️ Em desenvolvimento |  |
-| 2 | Patrimonial | 🛠️ Em desenvolvimento |  |
-| 2 | Pension Plan | 🛠️ Em desenvolvimento |  |
-| 2 | Person | 🛠️ Em desenvolvimento |  |
-| 2 | Resources | 🛠️ Em desenvolvimento |   |
-| 2 | Responsibility | 🛠️ Em desenvolvimento |  |
-| 2 | Rural | 🛠️ Em desenvolvimento |  |
-| 2 | Transport | 🛠️ Em desenvolvimento | |
-| 3 | Claim Notification | 🚧 A ser desenvolvido em breve | |
-| 3 | Endorsement | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Acceptance and Branches Abroad | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Auto | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Capitalization | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Contract LifePension | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Financial Risk | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Housing | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Patrimonial | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Person | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Responsibility | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Rural | 🚧 A ser desenvolvido em breve | |
-| 3 | Quote Transport | 🚧 A ser desenvolvido em breve | |
+| 2 | Financial Assistance | ✅ Disponível |  |
+| 2 | Financial Risk | ✅ Disponível |  |
+| 2 | Housing | ✅ Disponível |  |
+| 2 | Life Pension | ✅ Disponível |  |
+| 2 | Patrimonial | ✅ Disponível |  |
+| 2 | Pension Plan | ✅ Disponível |  |
+| 2 | Person | ✅ Disponívelo |  |
+| 2 | Resources | ✅ Disponível |   |
+| 2 | Responsibility | ✅ Disponível |  |
+| 2 | Rural | ✅ Disponível |  |
+| 2 | Transport | ✅ Disponível | |
+| 3 | Claim Notification | 🛠️ Em desenvolvimento | |
+| 3 | Endorsement | 🛠️ Em desenvolvimento | |
+| 3 | Withdrawal | 🛠️ Em desenvolvimento | |
+| 3 | Dynamic Fields | 🛠️ Em desenvolvimento | |
+| 3 | Quote Acceptance and Branches Abroad | 🛠️ Em desenvolvimento | |
+| 3 | Quote Auto | 🛠️ Em desenvolvimento | |
+| 3 | Quote Capitalization | 🛠️ Em desenvolvimento | |
+| 3 | Quote Contract LifePension | 🛠️ Em desenvolvimento | |
+| 3 | Quote Financial Risk | 🛠️ Em desenvolvimento | |
+| 3 | Quote Housing | 🛠️ Em desenvolvimento | |
+| 3 | Quote Patrimonial | 🛠️ Em desenvolvimento | |
+| 3 | Quote Person | 🛠️ Em desenvolvimento | |
+| 3 | Quote Responsibility | 🛠️ Em desenvolvimento | |
+| 3 | Quote Rural | 🛠️ Em desenvolvimento | |
+| 3 | Quote Transport | 🛠️ Em desenvolvimento | |
