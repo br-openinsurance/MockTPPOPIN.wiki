@@ -5,11 +5,11 @@ O Mock TPP permite que participantes do ecossistema Open Insurance Brasil testem
 - **Iniciador:** responsável por realizar chamadas para obtenção de dados.
 - **Transmissor:** responsável por disponibilizar e transmitir dados a outros participantes.
 
-Atualmente, o Mock TPP contempla o papel de iniciador de dados. Abaixo, explicamos o que pode ser testado.
+Atualmente, o Mock TPP contempla o papel de iniciador. Abaixo, explicamos o que pode ser testado.
 
 ### 1. Caso de Uso: Testar fluxo de iniciação usando o Mock TPP como uma transmissora de dados
 
-O Mock TPP não implementa o papel de iniciadora. Essa funcionalidade é contemplada pelo Mock OPIN, disponível em https://github.com/br-openinsurance/MockOPIN.
+O Mock TPP não implementa o papel de transmissor de dados. Essa funcionalidade é contemplada pelo Mock OPIN, disponível em https://github.com/br-openinsurance/MockOPIN.
 
 ### 2. Caso de Uso: Testar fluxo de transmissão usando o Mock TPP como uma iniciadora
 O Mock TPP simula um Third Party Provider. Isso permite que o participante teste seu papel de transmissor, realizando chamadas para consumir dados disponíveis pela sua implementação.
