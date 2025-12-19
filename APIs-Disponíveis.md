@@ -18,18 +18,18 @@ Esta página lista todas as APIs do Open Insurance Brasil cujas jornadas já est
 | 2 | Responsibility | ✅ Disponível |  |
 | 2 | Rural | ✅ Disponível |  |
 | 2 | Transport | ✅ Disponível | |
-| 3 | Claim Notification | 🛠️ Em desenvolvimento | |
-| 3 | Endorsement | 🛠️ Em desenvolvimento | |
-| 3 | Withdrawal | 🛠️ Em desenvolvimento | |
-| 3 | Dynamic Fields | 🛠️ Em desenvolvimento | |
-| 3 | Quote Acceptance and Branches Abroad | 🛠️ Em desenvolvimento | |
-| 3 | Quote Auto | 🛠️ Em desenvolvimento | |
-| 3 | Quote Capitalization | 🛠️ Em desenvolvimento | |
-| 3 | Quote Contract LifePension | 🛠️ Em desenvolvimento | |
-| 3 | Quote Financial Risk | 🛠️ Em desenvolvimento | |
-| 3 | Quote Housing | 🛠️ Em desenvolvimento | |
-| 3 | Quote Patrimonial | 🛠️ Em desenvolvimento | |
-| 3 | Quote Person | 🛠️ Em desenvolvimento | |
-| 3 | Quote Responsibility | 🛠️ Em desenvolvimento | |
-| 3 | Quote Rural | 🛠️ Em desenvolvimento | |
-| 3 | Quote Transport | 🛠️ Em desenvolvimento | |
+| 3 | Claim Notification | ✅ Disponível | |
+| 3 | Endorsement | ✅ Disponível | |
+| 3 | Withdrawal | ✅ Disponível | |
+| 3 | Dynamic Fields | ✅ Disponível | |
+| 3 | Quote Acceptance and Branches Abroad | ✅ Disponível | |
+| 3 | Quote Auto | ✅ Disponível | |
+| 3 | Quote Capitalization | ✅ Disponível | |
+| 3 | Quote Contract LifePension | ✅ Disponível | |
+| 3 | Quote Financial Risk | ✅ Disponível | |
+| 3 | Quote Housing | ✅ Disponível | |
+| 3 | Quote Patrimonial | ✅ Disponível | |
+| 3 | Quote Person | ✅ Disponível | |
+| 3 | Quote Responsibility | ✅ Disponível | |
+| 3 | Quote Rural | ✅ Disponível | |
+| 3 | Quote Transport | ✅ Disponível | |
